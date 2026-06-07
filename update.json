@@ -1,0 +1,6 @@
+{
+  "versionCode": 2,
+  "versionName": "2.0.0",
+  "url": "https://github.com/GHOST1D/GhostidOTA/releases/download/v2.0.0/app-release.apk",
+  "releaseNotes": "Añadida función de Zapping y Control Parental con PIN 0000. Además el Bypass de la pantalla negra ha sido superado."
+}
